@@ -1,0 +1,61 @@
+# Synthetic city, directed roads, km
+L,Central Station
+L,City Library
+L,University
+L,City Hospital
+L,Museum
+L,Airport
+L,Market
+L,City Hall
+L,Park
+L,Stadium
+L,School
+L,Harbor
+L,Old Town
+L,Art Gallery
+L,Bus Terminal
+L,Science Center
+L,Town Square
+L,Convention Center
+L,Botanical Garden
+L,West Station
+R,Central Station,City Library,1
+R,Central Station,University,4
+R,City Library,University,1
+R,City Library,City Hospital,4
+R,University,City Hospital,1
+R,University,Museum,4
+R,City Hospital,Museum,1
+R,City Hospital,Airport,4
+R,Museum,Airport,1
+R,Museum,Market,4
+R,Airport,Market,1
+R,Airport,City Hall,4
+R,Market,City Hall,1
+R,Market,Park,4
+R,City Hall,Park,1
+R,City Hall,Stadium,4
+R,Park,Stadium,1
+R,Park,School,4
+R,Stadium,School,1
+R,Stadium,Harbor,4
+R,School,Harbor,1
+R,School,Old Town,4
+R,Harbor,Old Town,1
+R,Harbor,Art Gallery,4
+R,Old Town,Art Gallery,1
+R,Old Town,Bus Terminal,4
+R,Art Gallery,Bus Terminal,1
+R,Art Gallery,Science Center,4
+R,Bus Terminal,Science Center,1
+R,Bus Terminal,Town Square,4
+R,Science Center,Town Square,1
+R,Science Center,Convention Center,4
+R,Town Square,Convention Center,1
+R,Town Square,Botanical Garden,4
+R,Convention Center,Botanical Garden,1
+R,Convention Center,West Station,4
+R,Botanical Garden,West Station,1
+R,Botanical Garden,Central Station,4
+R,West Station,Central Station,1
+R,West Station,City Library,4

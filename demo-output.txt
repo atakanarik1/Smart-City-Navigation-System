@@ -1,0 +1,8 @@
+
+Smart City Navigation
+1 Locations  2 Shortest route  3 Compare  4 Roads  5 Add road  6 Remove road  0 Exit
+Location / start: Destination: Dijkstra: Central Station -> City Library -> University | 2.00 km | 2 roads
+BFS: Central Station -> University | 4.00 km | 1 road
+
+Smart City Navigation
+1 Locations  2 Shortest route  3 Compare  4 Roads  5 Add road  6 Remove road  0 Exit

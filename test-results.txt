@@ -1,0 +1,14 @@
+PASS weighted shortest path matches algs4
+PASS BFS fewest hops
+PASS same location
+PASS disconnected destination
+PASS BFS disconnected
+PASS unknown location
+PASS duplicate location
+PASS duplicate road
+PASS negative weight
+PASS NaN weight
+PASS route after removal
+PASS route after addition
+PASS dataset size
+13 checks passed
